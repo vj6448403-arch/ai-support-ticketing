@@ -22,7 +22,7 @@ A **Salesforce Service Cloud** project for telecom support teams, built with the
 ## Project structure
 
 ```text
-ai-support-ticketing.zip/
+ai-support-ticketing/
 ├── data/                # Sample case CSV for Data Import Wizard
 ├── force-app/           # Salesforce metadata, Apex classes, triggers & tests
 └── sfdx-project.json    # SFDX project configuration
